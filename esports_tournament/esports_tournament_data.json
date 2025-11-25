@@ -1,0 +1,728 @@
+{
+  "name": "Thapar E-sports tournament",
+  "description": "Multi-title E-Sports tournament for Thapar students with games like FPS, MOBA, and Battle Royale teams competing for glory.",
+  "teams": [
+    {
+      "name": "Digital Dragoons",
+      "wins": 3,
+      "losses": 2,
+      "points": 9,
+      "players": [
+        {
+          "name": "Sahil Goyal",
+          "ign": "godzilla",
+          "role": "Sniper",
+          "team_name": "Digital Dragoons"
+        },
+        {
+          "name": "Aarav Malhotra",
+          "ign": "stormRider",
+          "role": "IGL",
+          "team_name": "Digital Dragoons"
+        },
+        {
+          "name": "Raghav Sethi",
+          "ign": "bladeX",
+          "role": "Entry Fragger",
+          "team_name": "Digital Dragoons"
+        },
+        {
+          "name": "Neeraj Mehta",
+          "ign": "zeroMind",
+          "role": "Support",
+          "team_name": "Digital Dragoons"
+        },
+        {
+          "name": "Ritik Dua",
+          "ign": "flashBurn",
+          "role": "Assaulter",
+          "team_name": "Digital Dragoons"
+        },
+        {
+          "name": "Pratham Kapoor",
+          "ign": "metaVision",
+          "role": "Controller",
+          "team_name": "Digital Dragoons"
+        }
+      ]
+    },
+    {
+      "name": "Cyber Titans",
+      "wins": 2,
+      "losses": 3,
+      "points": 6,
+      "players": [
+        {
+          "name": "Ishaan Vora",
+          "ign": "hexByte",
+          "role": "Support",
+          "team_name": "Cyber Titans"
+        },
+        {
+          "name": "Kabir Khanna",
+          "ign": "darkNova",
+          "role": "Sniper",
+          "team_name": "Cyber Titans"
+        },
+        {
+          "name": "Vivaan Arora",
+          "ign": "quickSilver",
+          "role": "Entry Fragger",
+          "team_name": "Cyber Titans"
+        },
+        {
+          "name": "Harshit Mittal",
+          "ign": "omegaLord",
+          "role": "IGL",
+          "team_name": "Cyber Titans"
+        },
+        {
+          "name": "Tanish Sharma",
+          "ign": "voltRush",
+          "role": "Assaulter",
+          "team_name": "Cyber Titans"
+        },
+        {
+          "name": "Rohan Vaidya",
+          "ign": "skyFury",
+          "role": "Initiator",
+          "team_name": "Cyber Titans"
+        }
+      ]
+    },
+    {
+      "name": "Phantom Strikers",
+      "wins": 5,
+      "losses": 0,
+      "points": 15,
+      "players": [
+        {
+          "name": "Aditya Rao",
+          "ign": "shadowClaw",
+          "role": "Entry Fragger",
+          "team_name": "Phantom Strikers"
+        },
+        {
+          "name": "Kunal Singh",
+          "ign": "iceWolf",
+          "role": "Sniper",
+          "team_name": "Phantom Strikers"
+        },
+        {
+          "name": "Daksh Aggarwal",
+          "ign": "novaStar",
+          "role": "Controller",
+          "team_name": "Phantom Strikers"
+        },
+        {
+          "name": "Hardik Kapoor",
+          "ign": "stormEdge",
+          "role": "IGL",
+          "team_name": "Phantom Strikers"
+        },
+        {
+          "name": "Vivek Chauhan",
+          "ign": "quickFire",
+          "role": "Support",
+          "team_name": "Phantom Strikers"
+        },
+        {
+          "name": "Anshul Rana",
+          "ign": "psyBlade",
+          "role": "Initiator",
+          "team_name": "Phantom Strikers"
+        }
+      ]
+    },
+    {
+      "name": "Apex Predators",
+      "wins": 1,
+      "losses": 4,
+      "points": 3,
+      "players": [
+        {
+          "name": "Rajveer Kohli",
+          "ign": "ironBeast",
+          "role": "Support",
+          "team_name": "Apex Predators"
+        },
+        {
+          "name": "Samar Dutta",
+          "ign": "galaxyGun",
+          "role": "Sniper",
+          "team_name": "Apex Predators"
+        },
+        {
+          "name": "Yash Pal",
+          "ign": "nightFlash",
+          "role": "Entry Fragger",
+          "team_name": "Apex Predators"
+        },
+        {
+          "name": "Udit Verma",
+          "ign": "grimZero",
+          "role": "IGL",
+          "team_name": "Apex Predators"
+        },
+        {
+          "name": "Amit Kaushik",
+          "ign": "bladeNova",
+          "role": "Controller",
+          "team_name": "Apex Predators"
+        },
+        {
+          "name": "Rohan Dixit",
+          "ign": "skyShock",
+          "role": "Assaulter",
+          "team_name": "Apex Predators"
+        }
+      ]
+    },
+    {
+      "name": "Omega Outlaws",
+      "wins": 2,
+      "losses": 2,
+      "points": 6,
+      "players": [
+        {
+          "name": "Arnav Singh",
+          "ign": "solarStrike",
+          "role": "Sniper",
+          "team_name": "Omega Outlaws"
+        },
+        {
+          "name": "Dhruv Nanda",
+          "ign": "ghostLine",
+          "role": "Support",
+          "team_name": "Omega Outlaws"
+        },
+        {
+          "name": "Animesh Pal",
+          "ign": "ignitePro",
+          "role": "IGL",
+          "team_name": "Omega Outlaws"
+        },
+        {
+          "name": "Rohit Sharma",
+          "ign": "iceBreaker",
+          "role": "Entry Fragger",
+          "team_name": "Omega Outlaws"
+        },
+        {
+          "name": "Rishi Taneja",
+          "ign": "novaEdge",
+          "role": "Controller",
+          "team_name": "Omega Outlaws"
+        },
+        {
+          "name": "Keshav Rao",
+          "ign": "voidHunter",
+          "role": "Assaulter",
+          "team_name": "Omega Outlaws"
+        }
+      ]
+    },
+    {
+      "name": "Viper Vanguards",
+      "wins": 3,
+      "losses": 1,
+      "points": 9,
+      "players": [
+        {
+          "name": "Lakshay Arora",
+          "ign": "venomStrike",
+          "role": "Support",
+          "team_name": "Viper Vanguards"
+        },
+        {
+          "name": "Pranav Sood",
+          "ign": "alphaVenom",
+          "role": "Entry Fragger",
+          "team_name": "Viper Vanguards"
+        },
+        {
+          "name": "Ansh Mehra",
+          "ign": "shadowFang",
+          "role": "Sniper",
+          "team_name": "Viper Vanguards"
+        },
+        {
+          "name": "Divyansh Thakur",
+          "ign": "ironVenom",
+          "role": "IGL",
+          "team_name": "Viper Vanguards"
+        },
+        {
+          "name": "Yuvraj Batra",
+          "ign": "stormVenom",
+          "role": "Controller",
+          "team_name": "Viper Vanguards"
+        },
+        {
+          "name": "Karan Dogra",
+          "ign": "silentVenom",
+          "role": "Assaulter",
+          "team_name": "Viper Vanguards"
+        }
+      ]
+    },
+    {
+      "name": "Nebula Knights",
+      "wins": 4,
+      "losses": 1,
+      "points": 12,
+      "players": [
+        {
+          "name": "Rudra Taneja",
+          "ign": "cosmicEdge",
+          "role": "Sniper",
+          "team_name": "Nebula Knights"
+        },
+        {
+          "name": "Kartik Goel",
+          "ign": "voidStar",
+          "role": "Support",
+          "team_name": "Nebula Knights"
+        },
+        {
+          "name": "Shaurya Hans",
+          "ign": "novaKnight",
+          "role": "IGL",
+          "team_name": "Nebula Knights"
+        },
+        {
+          "name": "Devansh Arora",
+          "ign": "galaxyWing",
+          "role": "Entry Fragger",
+          "team_name": "Nebula Knights"
+        },
+        {
+          "name": "Arpit Sandhu",
+          "ign": "blackMeteor",
+          "role": "Controller",
+          "team_name": "Nebula Knights"
+        },
+        {
+          "name": "Advik Malhotra",
+          "ign": "stellarShot",
+          "role": "Initiator",
+          "team_name": "Nebula Knights"
+        }
+      ]
+    },
+    {
+      "name": "Crimson Raiders",
+      "wins": 0,
+      "losses": 5,
+      "points": 0,
+      "players": [
+        {
+          "name": "Harsh Walia",
+          "ign": "crimsonAce",
+          "role": "Sniper",
+          "team_name": "Crimson Raiders"
+        },
+        {
+          "name": "Aman Goel",
+          "ign": "deepSlash",
+          "role": "Support",
+          "team_name": "Crimson Raiders"
+        },
+        {
+          "name": "Kartik Sharma",
+          "ign": "flameClaw",
+          "role": "Entry Fragger",
+          "team_name": "Crimson Raiders"
+        },
+        {
+          "name": "Rohin Verma",
+          "ign": "soulBurn",
+          "role": "Controller",
+          "team_name": "Crimson Raiders"
+        },
+        {
+          "name": "Utkarsh Rao",
+          "ign": "darkReign",
+          "role": "IGL",
+          "team_name": "Crimson Raiders"
+        },
+        {
+          "name": "Sumeet Mehra",
+          "ign": "fireNova",
+          "role": "Assaulter",
+          "team_name": "Crimson Raiders"
+        }
+      ]
+    },
+    {
+      "name": "Thunder Wolves",
+      "wins": 2,
+      "losses": 2,
+      "points": 6,
+      "players": [
+        {
+          "name": "Ashish Saluja",
+          "ign": "stormWolf",
+          "role": "Entry Fragger",
+          "team_name": "Thunder Wolves"
+        },
+        {
+          "name": "Harshit Kapoor",
+          "ign": "iceWolf2",
+          "role": "Sniper",
+          "team_name": "Thunder Wolves"
+        },
+        {
+          "name": "Nakul Dutt",
+          "ign": "novaWolf",
+          "role": "Support",
+          "team_name": "Thunder Wolves"
+        },
+        {
+          "name": "Rudransh Yadav",
+          "ign": "skyWolf",
+          "role": "IGL",
+          "team_name": "Thunder Wolves"
+        },
+        {
+          "name": "Raghav Verma",
+          "ign": "thunderClaw",
+          "role": "Controller",
+          "team_name": "Thunder Wolves"
+        },
+        {
+          "name": "Somesh Khurana",
+          "ign": "alphaWolf",
+          "role": "Assaulter",
+          "team_name": "Thunder Wolves"
+        }
+      ]
+    },
+    {
+      "name": "Obsidian Reapers",
+      "wins": 4,
+      "losses": 1,
+      "points": 12,
+      "players": [
+        {
+          "name": "Yogesh Rana",
+          "ign": "voidReaper",
+          "role": "Entry Fragger",
+          "team_name": "Obsidian Reapers"
+        },
+        {
+          "name": "Uday Singh",
+          "ign": "darkSpear",
+          "role": "Sniper",
+          "team_name": "Obsidian Reapers"
+        },
+        {
+          "name": "Anay Verma",
+          "ign": "soulBlade",
+          "role": "Support",
+          "team_name": "Obsidian Reapers"
+        },
+        {
+          "name": "Krish Matta",
+          "ign": "deepReaper",
+          "role": "IGL",
+          "team_name": "Obsidian Reapers"
+        },
+        {
+          "name": "Sarthak Jain",
+          "ign": "stormReap",
+          "role": "Controller",
+          "team_name": "Obsidian Reapers"
+        },
+        {
+          "name": "Jatin Kaur",
+          "ign": "silentReap",
+          "role": "Initiator",
+          "team_name": "Obsidian Reapers"
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "match_id": 1,
+      "team1": "Digital Dragoons",
+      "team2": "Cyber Titans",
+      "match_date": "2025-01-10",
+      "match_time": "18:00:00",
+      "venue_name": "Arena X",
+      "is_online": false,
+      "score_team1": 16,
+      "score_team2": 12,
+      "winner": "Digital Dragoons"
+    },
+    {
+      "match_id": 2,
+      "team1": "Phantom Strikers",
+      "team2": "Apex Predators",
+      "match_date": "2025-01-11",
+      "match_time": "19:00:00",
+      "venue_name": "Online Server",
+      "is_online": true,
+      "score_team1": 18,
+      "score_team2": 7,
+      "winner": "Phantom Strikers"
+    },
+    {
+      "match_id": 3,
+      "team1": "Nebula Knights",
+      "team2": "Crimson Raiders",
+      "match_date": "2025-01-12",
+      "match_time": "17:30:00",
+      "venue_name": "VR Arena",
+      "is_online": false,
+      "score_team1": 20,
+      "score_team2": 9,
+      "winner": "Nebula Knights"
+    },
+    {
+      "match_id": 4,
+      "team1": "Viper Vanguards",
+      "team2": "Omega Outlaws",
+      "match_date": "2025-01-13",
+      "match_time": "20:00:00",
+      "venue_name": "Arena X",
+      "is_online": false,
+      "score_team1": 15,
+      "score_team2": 14,
+      "winner": "Viper Vanguards"
+    },
+    {
+      "match_id": 5,
+      "team1": "Thunder Wolves",
+      "team2": "Obsidian Reapers",
+      "match_date": "2025-01-14",
+      "match_time": "16:00:00",
+      "venue_name": "Online Server",
+      "is_online": true,
+      "score_team1": 11,
+      "score_team2": 19,
+      "winner": "Obsidian Reapers"
+    },
+    {
+      "match_id": 6,
+      "team1": "Digital Dragoons",
+      "team2": "Phantom Strikers",
+      "match_date": "2025-01-15",
+      "match_time": "18:30:00",
+      "venue_name": "Online Server",
+      "is_online": true,
+      "score_team1": 10,
+      "score_team2": 18,
+      "winner": "Phantom Strikers"
+    },
+    {
+      "match_id": 7,
+      "team1": "Cyber Titans",
+      "team2": "Crimson Raiders",
+      "match_date": "2025-01-17",
+      "match_time": "19:00:00",
+      "venue_name": "Arena X",
+      "is_online": false,
+      "score_team1": 16,
+      "score_team2": 9,
+      "winner": "Cyber Titans"
+    },
+    {
+      "match_id": 8,
+      "team1": "Omega Outlaws",
+      "team2": "Apex Predators",
+      "match_date": "2025-01-18",
+      "match_time": "17:45:00",
+      "venue_name": "VR Arena",
+      "is_online": false,
+      "score_team1": 13,
+      "score_team2": 15,
+      "winner": "Apex Predators"
+    },
+    {
+      "match_id": 9,
+      "team1": "Viper Vanguards",
+      "team2": "Nebula Knights",
+      "match_date": "2025-01-20",
+      "match_time": "18:20:00",
+      "venue_name": "Online Server",
+      "is_online": true,
+      "score_team1": 14,
+      "score_team2": 17,
+      "winner": "Nebula Knights"
+    },
+    {
+      "match_id": 10,
+      "team1": "Obsidian Reapers",
+      "team2": "Phantom Strikers",
+      "match_date": "2025-01-21",
+      "match_time": "19:40:00",
+      "venue_name": "Arena X",
+      "is_online": false,
+      "score_team1": 12,
+      "score_team2": 13,
+      "winner": "Phantom Strikers"
+    },
+    {
+      "match_id": 11,
+      "team1": "Digital Dragoons",
+      "team2": "Viper Vanguards",
+      "match_date": "2025-01-23",
+      "match_time": "18:00:00",
+      "venue_name": "Online Server",
+      "is_online": true,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 12,
+      "team1": "Cyber Titans",
+      "team2": "Nebula Knights",
+      "match_date": "2025-01-24",
+      "match_time": "19:30:00",
+      "venue_name": "VR Arena",
+      "is_online": false,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 13,
+      "team1": "Apex Predators",
+      "team2": "Thunder Wolves",
+      "match_date": "2025-01-25",
+      "match_time": "20:15:00",
+      "venue_name": "Arena X",
+      "is_online": false,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 14,
+      "team1": "Crimson Raiders",
+      "team2": "Omega Outlaws",
+      "match_date": "2025-01-26",
+      "match_time": "18:45:00",
+      "venue_name": "Online Server",
+      "is_online": true,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 15,
+      "team1": "Phantom Strikers",
+      "team2": "Thunder Wolves",
+      "match_date": "2025-01-28",
+      "match_time": "17:55:00",
+      "venue_name": "Arena X",
+      "is_online": false,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 16,
+      "team1": "Nebula Knights",
+      "team2": "Apex Predators",
+      "match_date": "2025-01-29",
+      "match_time": "19:00:00",
+      "venue_name": "VR Arena",
+      "is_online": false,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 17,
+      "team1": "Omega Outlaws",
+      "team2": "Obsidian Reapers",
+      "match_date": "2025-01-30",
+      "match_time": "18:10:00",
+      "venue_name": "Online Server",
+      "is_online": true,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 18,
+      "team1": "Digital Dragoons",
+      "team2": "Nebula Knights",
+      "match_date": "2025-02-01",
+      "match_time": "19:30:00",
+      "venue_name": "Arena X",
+      "is_online": false,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 19,
+      "team1": "Viper Vanguards",
+      "team2": "Crimson Raiders",
+      "match_date": "2025-02-02",
+      "match_time": "18:30:00",
+      "venue_name": "Online Server",
+      "is_online": true,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    },
+    {
+      "match_id": 20,
+      "team1": "Phantom Strikers",
+      "team2": "Omega Outlaws",
+      "match_date": "2025-02-03",
+      "match_time": "20:00:00",
+      "venue_name": "Arena X",
+      "is_online": false,
+      "score_team1": null,
+      "score_team2": null,
+      "winner": null
+    }
+  ],
+  "fanvote": {
+    "player_votes": {
+      "Sahil Goyal": 15,
+      "Aditya Rao": 21,
+      "Rudra Taneja": 9,
+      "Rajveer Kohli": 5,
+      "Lakshay Arora": 11
+    },
+    "team_votes": {
+      "Phantom Strikers": 32,
+      "Nebula Knights": 25,
+      "Obsidian Reapers": 18
+    },
+    "ign_votes": {
+      "godzilla": 13,
+      "shadowClaw": 15,
+      "cosmicEdge": 9,
+      "ironBeast": 6,
+      "venomStrike": 8
+    }
+  },
+  "achievements": {
+    "badges": {
+      "Phantom Strikers": [
+        "Unstoppable Streak",
+        "Crowd Favorite"
+      ],
+      "Nebula Knights": [
+        "Fastest Win"
+      ],
+      "Digital Dragoons": [
+        "Fan Favorite",
+        "#goated_team",
+        "#super_strikers"
+      ],
+      "Obsidian Reapers": [
+        "Sharp Shooters"
+      ]
+    }
+  }
+}
